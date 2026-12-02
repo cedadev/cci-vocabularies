@@ -268,3 +268,5 @@ prod_multiAnnCum`MULTIMISSION_ANNUAL_CUMULATIVE_DH_GRID-5KM```
 prod_grid`GRID```
 prod_basin`BASIN```
 prod_gll`GLL```
+prod_amsr2`AMSR2```
+prod_amsre`AMSRE```

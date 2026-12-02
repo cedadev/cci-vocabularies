@@ -864,3 +864,7 @@ mapa:plat_sentinel3d cci:hasSensor mapb:sens_slstr .
 
 mapb:sens_slstr cci:hasPlatform mapa:plat_sentinel3d .
 
+mapa:plat_icesat-2 cci:hasSensor mapb:sens_altas .
+
+mapb:sens_altas cci:hasPlatform mapa:plat_icesat-2 .
+

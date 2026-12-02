@@ -6,7 +6,7 @@
 
 cci-collection:sensor a skos:Collection ;
     dc:creator "Science and Technology Facilities Council" ;
-    dc:date "2026-11-24" ;
+    dc:date "2026-12-02" ;
     dc:description "The sensors that have been used in the collection of the data for the ESA Climate Change Initiative (CCI)." ;
     dc:publisher "STFC"@en ;
     dc:rights "This work is licensed under a BSD license."@en ;
@@ -30,6 +30,7 @@ cci-collection:sensor a skos:Collection ;
         <https://vocab.ceda.ac.uk/collection/cci/sensor/sens_asar>,
         <https://vocab.ceda.ac.uk/collection/cci/sensor/sens_ascat>,
         <https://vocab.ceda.ac.uk/collection/cci/sensor/sens_aster>,
+        <https://vocab.ceda.ac.uk/collection/cci/sensor/sens_atlas>,
         <https://vocab.ceda.ac.uk/collection/cci/sensor/sens_atsr>,
         <https://vocab.ceda.ac.uk/collection/cci/sensor/sens_atsr2>,
         <https://vocab.ceda.ac.uk/collection/cci/sensor/sens_avhrr>,

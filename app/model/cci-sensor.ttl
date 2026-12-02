@@ -1351,3 +1351,16 @@ cci_sensor_coll: skos:member cci_sensor_concept:sens_ahi .
 
 cci_sensor_scheme: skos:hasTopConcept cci_sensor_concept:sens_ahi .
 
+cci_sensor_concept:sens_atlas a skos:Concept, cci_ontology:sensor;
+    skos:inScheme cci_sensor_scheme: ;
+    skos:prefLabel "ATLAS"@en ;
+    skos:definition "Advanced Topographic Laser Altimeter System"@en ;
+    skos:scopeNote "Advanced Topographic Laser Altimeter System"@en ;
+    rdfs:seeAlso <https://space.oscar.wmo.int/instruments/view/atlas> ;
+    skos:topConceptOf cci_sensor_scheme: ;
+.
+
+cci_sensor_coll: skos:member cci_sensor_concept:sens_atlas .
+
+cci_sensor_scheme: skos:hasTopConcept cci_sensor_concept:sens_atlas .
+
